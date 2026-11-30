@@ -9,6 +9,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.net.toUri
 import androidx.lifecycle.lifecycleScope
+import com.example.bibliotecavirtual.R
 import com.example.bibliotecavirtual.databinding.ActivityCadastroBinding
 import com.example.bibliotecavirtual.db.MiniContoDatabase
 import com.example.bibliotecavirtual.model.MiniConto
@@ -84,7 +85,7 @@ class EditarActivity : AppCompatActivity() {
                 atualizarNoBanco(miniConto)
 
             }else{
-                Toast.makeText(this, "Preencha todos os Campos", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, getString(R.string.complete), Toast.LENGTH_SHORT).show()
             }
         }
 

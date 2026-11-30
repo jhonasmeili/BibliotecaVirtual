@@ -52,7 +52,7 @@ class CadastroActivity : AppCompatActivity() {
         binding.btnSalvar.setOnClickListener {
 
             if(!::uriSelecionada.isInitialized){
-                Toast.makeText(this, "Selecione uma imagem", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, getString(R.string.select), Toast.LENGTH_SHORT).show()
                 return@setOnClickListener
             }
 
@@ -74,7 +74,7 @@ class CadastroActivity : AppCompatActivity() {
                 salvarNoBanco(novoMiniConto)
 
             }else{
-                Toast.makeText(this, "Preencha todos os Campos", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, getString(R.string.complete), Toast.LENGTH_SHORT).show()
             }
         }
 

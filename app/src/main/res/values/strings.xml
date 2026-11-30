@@ -16,4 +16,6 @@
     <string name="edit">Edit</string>
     <string name="delete">Delete</string>
     <string name="save">Save</string>
+    <string name="complete">Complete all the fields</string>
+    <string name="select">Select an image</string>
 </resources>
