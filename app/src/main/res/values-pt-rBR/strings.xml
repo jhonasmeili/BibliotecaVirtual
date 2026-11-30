@@ -6,6 +6,7 @@
     <string name="rate">Avalie-nos!</string>
     <string name="footer">Desenvolvido por Antônio Francis na disciplina ARQDMO1</string>
     <string name="filter">Filtrar por Nome</string>
+    <string name="filter_genre">Filtrar por Genero</string>
     <string name="book_name">Nome do Conto</string>
     <string name="book_genre">Genero</string>
     <string name="book_synopsis">Sinopse</string>

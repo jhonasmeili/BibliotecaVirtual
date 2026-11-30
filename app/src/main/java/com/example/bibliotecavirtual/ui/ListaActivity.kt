@@ -2,6 +2,8 @@ package com.example.bibliotecavirtual.ui
 
 import android.content.Intent
 import android.os.Bundle
+import android.text.Editable
+import android.text.TextWatcher
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.DividerItemDecoration
@@ -26,6 +28,7 @@ class ListaActivity : AppCompatActivity() {
 
         loadData()
         setupRecyclerView()
+        setupListeners()
     }
 
     override fun onResume() {
@@ -58,5 +61,37 @@ class ListaActivity : AppCompatActivity() {
             addItemDecoration(DividerItemDecoration(context, DividerItemDecoration.VERTICAL))
             adapter = this@ListaActivity.adapter
         }
+    }
+
+    fun setupListeners(){
+        binding.edtNomeFiltro.addTextChangedListener(object : TextWatcher {
+            override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
+
+            override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {
+                val filtro = s.toString().lowercase()
+                val filtrados = miniContos.filter{
+                    it.nome.lowercase().contains(filtro)
+                }
+
+                adapter.updateLista(filtrados)
+            }
+
+            override fun afterTextChanged(s: Editable?) {}
+        })
+
+        binding.edtGeneroFiltro.addTextChangedListener(object : TextWatcher{
+            override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
+
+            override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {
+                val filtro = s.toString().lowercase()
+                val filtrados = miniContos.filter{
+                    it.genero.lowercase().contains(filtro)
+                }
+
+                adapter.updateLista(filtrados)
+            }
+
+            override fun afterTextChanged(s: Editable?) {}
+        })
     }
 }

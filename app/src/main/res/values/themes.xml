@@ -6,6 +6,7 @@
 
     </style>
     <color name="ui_background">@color/white</color>
+    <color name="ui_filter">@color/bright_white</color>
     <color name="ui_edges">@color/light_blue</color>
     <color name="ui_standard_button">@color/light_purple</color>
     <color name="ui_rate_us_button">@color/rate_us_green</color>

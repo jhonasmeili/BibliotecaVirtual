@@ -6,6 +6,7 @@
     <string name="rate">Rate us!</string>
     <string name="footer">Developed by Antônio Francis on ARQDMO1 course</string>
     <string name="filter">Search by Name</string>
+    <string name="filter_genre">Search by Genre</string>
     <string name="book_name">Book Name</string>
     <string name="book_genre">Genre</string>
     <string name="book_synopsis">Synopsis</string>
